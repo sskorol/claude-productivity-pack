@@ -1,0 +1,55 @@
+# macOS
+.DS_Store
+
+# Node / npm (GWS CLI, Playwright CLI, skills CLI)
+node_modules/
+package-lock.json
+.npm/
+
+# Python / uv (mlx_whisper, gws auth fix scripts)
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.python-version
+
+# Playwright / playwright-cli artifacts
+test-results/
+playwright-report/
+playwright/.cache/
+playwright-state.json
+# playwright-cli session logs (console-*.log, network-*.log, page-*.yml)
+.playwright-cli/
+screenshots/
+*.png
+*.pdf
+*.har
+*.zip
+
+# yt-dlp / ffmpeg — downloaded video and audio files
+*.mp4
+*.webm
+*.mkv
+*.m4v
+*.mp3
+*.m4a
+*.wav
+*.ogg
+
+# mlx_whisper transcript output
+*.srt
+*.vtt
+*.tsv
+*.json
+
+# Logs (nohup mlx_whisper, whisper progress)
+nohup.out
+*.log
+
+# Credentials and secrets — never commit
+credentials.json
+credentials.enc
+.encryption_key
+token.json
+.env
+.env.*
